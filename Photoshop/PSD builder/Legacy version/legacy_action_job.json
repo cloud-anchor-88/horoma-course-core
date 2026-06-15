@@ -1,0 +1,15 @@
+{
+  "input_folder": "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02",
+  "images": [
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.Alpha.0000.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.RGB_color.0000.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.VRayReflection.0000.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.VRayReflectionFilter.0000.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.VRayRefraction.0000.jpg",
+    "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02\\VRayCam002.VRayRefractionFilter.0000.jpg"
+  ],
+  "output_psd": "C:\\Users\\Horoma\\Desktop\\PS automation\\Automation Legacy\\Test 02.psd",
+  "action_set": "Horoma Essentials Archviz Professionals V.2",
+  "action_name": "Folder Structure"
+}

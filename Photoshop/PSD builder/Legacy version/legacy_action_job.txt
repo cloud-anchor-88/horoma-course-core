@@ -1,0 +1,11 @@
+INPUT_FOLDER=C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+OUTPUT_PSD=C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+ACTION_SET=Horoma Essentials Archviz Professionals V.2
+ACTION_NAME=Folder Structure
+__IMAGES__
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.Alpha.0000.jpg
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.RGB_color.0000.jpg
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.VRayReflection.0000.jpg
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.VRayReflectionFilter.0000.jpg
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.VRayRefraction.0000.jpg
+C:\Users\Horoma\Desktop\PS automation\Automation\Test V2\VRayCam001.VRayRefractionFilter.0000.jpg

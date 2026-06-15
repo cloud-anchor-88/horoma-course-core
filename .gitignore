@@ -1,0 +1,12 @@
+# Large/manual-download folders
+3d_Scenes/
+2d_Documents/
+Docs/
+Maps/
+3dsMax/Assets/
+
+# Optional temp/junk
+*.tmp
+~$*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,34 @@
+
+==== 2026-05-22T21:38:35 ====
+[legacy_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test 02\VRayCam002.jpg
+[legacy_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test 02
+[legacy_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation Legacy
+[legacy_launcher] Scanning sibling folders modified in the last 24 hours...
+[legacy_launcher] Found 2 folder(s) to process.
+[legacy_launcher] Input folder: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test 02
+[legacy_launcher] Image count: 7
+[legacy_launcher] Output PSD: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test 02.psd
+[legacy_launcher] Photoshop: C:\Program Files\Adobe\Adobe Photoshop 2022\Photoshop.exe
+[legacy_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test 02
+[legacy_launcher] Input folder: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test V2
+[legacy_launcher] Image count: 7
+[legacy_launcher] Output PSD: C:\Users\Horoma\Desktop\PS automation\Automation Legacy\Test V2.psd
+[legacy_launcher] Photoshop: C:\Program Files\Adobe\Adobe Photoshop 2022\Photoshop.exe
+
+==== 2026-05-22T21:54:19 ====
+[legacy_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[legacy_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[legacy_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[legacy_launcher] Scanning sibling folders modified in the last 24 hours...
+[legacy_launcher] Found 2 folder(s) to process.
+[legacy_launcher] Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[legacy_launcher] Image count: 6
+[legacy_launcher] Output PSD: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[legacy_launcher] Photoshop: C:\Program Files\Adobe\Adobe Photoshop 2022\Photoshop.exe
+[legacy_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[legacy_launcher] Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[legacy_launcher] Image count: 6
+[legacy_launcher] Output PSD: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[legacy_launcher] Photoshop: C:\Program Files\Adobe\Adobe Photoshop 2022\Photoshop.exe
+[legacy_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[legacy_launcher] Done. All folders processed successfully.

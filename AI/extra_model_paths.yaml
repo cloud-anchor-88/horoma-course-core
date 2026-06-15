@@ -1,0 +1,22 @@
+comfyui:
+  base_path: A:\PUT\THE BASE PATH\OF YOUR MODELS HERE\
+  checkpoints: models\checkpoints
+  diffusers: models\diffusers
+  loras: models\loras
+  clip: models\clip
+  clip_vision: models\clip_vision
+  embeddings: models\embeddings
+  vae: models\vae
+  vae_approx: models\vae_approx
+  controlnet: models\controlnet
+  gligen: models\gligen
+  upscale_models: models\upscale_models
+  hypernetworks: models\hypernetworks
+  ipadapter: models\ipadapter
+  prompt_expansion: models\prompt_expansion
+  ultralytics: models\ultralytics
+  ultralytics_bbox: models\ultralytics\bbox
+  ultralytics_segm: models\ultralytics\segm
+  sams: models\sams
+  diffusion_models: models\diffusion_models
+  unet: models\unet

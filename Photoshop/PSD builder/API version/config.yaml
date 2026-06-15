@@ -1,0 +1,220 @@
+extensions: [".jpg", ".jpeg", ".png", ".tif", ".tiff"]
+
+passes:
+  beauty: ["origRGB", "RGB_color", ".RGB.", " new.RGB"]
+  alpha: [".Alpha.", "Alpha"]
+  reflection: ["VRayReflection"]
+  refraction: ["VRayRefraction"]
+  refraction_filter: ["VRayRefractionFilter", "RefractionFilter"]
+
+exclude:
+  reflection: ["ReflectionFilter"]
+  refraction: ["RefractionFilter"]
+
+masks:
+  glass: {from_pass: refraction_filter}
+  white: {type: white}
+  alpha: {from_pass: alpha}
+
+groups:
+  - name: "CHECK FILTERS"
+    items:
+      - solid: {name: "SATURATION FILTER", color: [255, 0, 0], blend: "hue", opacity: 1.0, fill: 1.0}
+      - solid: {name: "COLOUR FILTER", color: [255, 0, 0], blend: "luminosity", opacity: 1.0, fill: 1.0}
+
+  - name: "REFS"
+  - name: "OUTPUT"
+  - name: "AI BLENDING"
+  - name: "FX (light rays, particles, rains, etc)"
+
+  - name: "LIGHTS LVLS + BURN DODGE 2"
+    items:
+      - solid: {name: "Dodge", color: [128, 128, 128], blend: "overlay", opacity: 1.0, fill: 1.0}
+      - solid: {name: "Burn", color: [128, 128, 128], blend: "overlay", opacity: 1.0, fill: 1.0}
+
+  - name: "VEGETATION FRONT"
+    mask: white
+    items:
+      - group: "VEGETATION FRONT CUTOUT"
+
+  - name: "PEOPLE"
+    mask: white
+    items:
+      - group: "PEOPLE CUTOUT"
+
+  - name: "GLASS REFLECTION"
+    mask: glass
+    items:
+      - pass_copy: {pass: reflection, name: "Reflection Overlay", blend: "overlay", opacity: 0.10, fill: 1.0}
+      - pass_copy: {pass: reflection, name: "Reflection Screen", blend: "screen", opacity: 0.25, fill: 1.0}
+      - pass_copy: {pass: reflection, name: "Reflection Normal", blend: "normal", opacity: 0.05, fill: 1.0}
+
+  - name: "PEOPLE GLASS"
+    mask: glass
+    items:
+      - pass_copy: {pass: reflection, name: "People Glass Reflection", blend: "normal", opacity: 0.10, fill: 1.0, clipped: true}
+      - group: "PEOPLE GLASS CUTOUT"
+
+  - name: "GLASS REFRACTION"
+    mask: glass
+    items:
+      - pass_copy: {pass: refraction, name: "Refraction Screen", blend: "screen", opacity: 0.25, fill: 1.0}
+      - pass_copy: {pass: refraction, name: "Refraction Normal", blend: "normal", opacity: 1.0, fill: 1.0}
+
+  - name: "LIGHTS LVLS + BURN DODGE 1"
+    items:
+      - solid: {name: "Dodge", color: [128, 128, 128], blend: "overlay", opacity: 1.0, fill: 1.0}
+      - solid: {name: "Burn", color: [128, 128, 128], blend: "overlay", opacity: 1.0, fill: 1.0}
+
+  - name: "GROUND REFLECTION"
+  - name: "COLOR & MATERIALS ADJUSTMENTS"
+
+  - name: "VEGETATION BACK"
+    mask: white
+    items:
+      - group: "VEGETATION BACK CUTOUT"
+
+  - name: "BASE ADJUSTMENTS"
+
+  - name: "BASE RENDER ELEMENTS"
+    items:
+      - imported_stack: {name: "__TIMESTAMP__", mask: alpha, beauty_first: true}
+
+  - name: "BACKGROUND"
+
+update:
+  matching:
+    psd_search_roots:
+      - "{project_root}"
+      - "{project_root}/Postproduction"
+    psd_extensions: [".psd", ".psb"]
+    strip_suffixes:
+      - "_passes"
+      - "_renderpasses"
+      - "_render_passes"
+    date_patterns:
+      - "%Y-%m-%d"
+      - "%Y.%m.%d"
+      - "%Y_%m_%d"
+    version_patterns:
+      - "v{n}"
+      - "V{n}"
+    prefer_exact_stem_match: true
+
+  archive:
+    enabled: true
+    hide_archived: true
+    rename_format: "{name}__OLD__{timestamp}"
+    archived_parent_group: "_ARCHIVE"
+
+  managed_groups:
+    - name: "BASE RENDER ELEMENTS"
+      mode: replace_children
+      source: imported_stack
+      archive_old_children: true
+      preserve_group_mask: false
+      rebuilt_mask: alpha
+
+    - name: "GLASS REFLECTION"
+      mode: replace_children
+      archive_old_children: true
+      preserve_group_mask: true
+
+    - name: "PEOPLE GLASS"
+      mode: replace_children
+      archive_old_children: true
+      preserve_group_mask: true
+
+    - name: "GLASS REFRACTION"
+      mode: replace_children
+      archive_old_children: true
+      preserve_group_mask: true
+
+  managed_layers:
+    - name: "Reflection Overlay"
+      pass: reflection
+      archive_old: true
+      insert_into_group: "GLASS REFLECTION"
+      blend: "overlay"
+      opacity: 0.10
+      fill: 1.0
+
+    - name: "Reflection Screen"
+      pass: reflection
+      archive_old: true
+      insert_into_group: "GLASS REFLECTION"
+      blend: "screen"
+      opacity: 0.25
+      fill: 1.0
+
+    - name: "Reflection Normal"
+      pass: reflection
+      archive_old: true
+      insert_into_group: "GLASS REFLECTION"
+      blend: "normal"
+      opacity: 0.05
+      fill: 1.0
+
+    - name: "People Glass Reflection"
+      pass: reflection
+      archive_old: true
+      insert_into_group: "PEOPLE GLASS"
+      blend: "normal"
+      opacity: 0.10
+      fill: 1.0
+      clipped: true
+
+    - name: "Refraction Screen"
+      pass: refraction
+      archive_old: true
+      insert_into_group: "GLASS REFRACTION"
+      blend: "screen"
+      opacity: 0.25
+      fill: 1.0
+
+    - name: "Refraction Normal"
+      pass: refraction
+      archive_old: true
+      insert_into_group: "GLASS REFRACTION"
+      blend: "normal"
+      opacity: 1.0
+      fill: 1.0
+
+  managed_masks:
+    - target_group: "BASE RENDER ELEMENTS"
+      mask: alpha
+      archive_old: false
+
+    - target_group: "GLASS REFLECTION"
+      mask: glass
+      archive_old: false
+
+    - target_group: "PEOPLE GLASS"
+      mask: glass
+      archive_old: false
+
+    - target_group: "GLASS REFRACTION"
+      mask: glass
+      archive_old: false
+
+  preserve_groups:
+    - "CHECK FILTERS"
+    - "REFS"
+    - "OUTPUT"
+    - "AI BLENDING"
+    - "FX (light rays, particles, rains, etc)"
+    - "LIGHTS LVLS + BURN DODGE 2"
+    - "VEGETATION FRONT"
+    - "PEOPLE"
+    - "LIGHTS LVLS + BURN DODGE 1"
+    - "GROUND REFLECTION"
+    - "COLOR & MATERIALS ADJUSTMENTS"
+    - "VEGETATION BACK"
+    - "BASE ADJUSTMENTS"
+    - "BACKGROUND"
+
+  safety:
+    fail_if_psd_missing: true
+    fail_if_multiple_psd_matches: true
+    fail_if_managed_target_missing: true
+    create_backup_copy_before_write: true

@@ -1,0 +1,75 @@
+
+==== 2026-05-22T22:37:44 ====
+[auto_updater] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02 V2\VRayCam002.jpg
+[auto_updater] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02 V2
+[auto_updater] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_updater] PSD updater resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_updater.py
+[auto_updater] Scanning sibling scene folders modified in the last 0.0833 hours...
+[auto_updater] Found 2 folder(s) to process.
+[auto_updater] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02 V2
+[auto_updater] Scene name candidates: ['Test 02 V2', 'Test 02']
+[auto_updater] Matched PSD/PSB: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_updater] updater stdout: 2026-05-22 22:37:44   [File]         Removed file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_updater] updater stdout: 2026-05-22 22:37:44   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_updater] updater stdout: Updating PSD in place: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_updater] updater stdout: Updating group: CHECK FILTERS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'SATURATION FILTER' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'COLOUR FILTER' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: LIGHTS LVLS + BURN DODGE 2
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Dodge' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Burn' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: VEGETATION FRONT
+[auto_updater] updater stdout: Updating group: PEOPLE
+[auto_updater] updater stdout: Updating group: GLASS REFLECTION
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Overlay' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Screen' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Normal' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: PEOPLE GLASS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'People Glass Reflection' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: GLASS REFRACTION
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Refraction Screen' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Refraction Normal' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: LIGHTS LVLS + BURN DODGE 1
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Dodge' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Burn' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: VEGETATION BACK
+[auto_updater] updater stdout: Updating group: BASE RENDER ELEMENTS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Fri May 22 2026 22.23.16' before moving it into local archive.
+[auto_updater] updater stdout: 
+[auto_updater] updater stdout: Done.
+[auto_updater] updater stdout: Updated PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_updater] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02 V2
+[auto_updater] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01 V2
+[auto_updater] Scene name candidates: ['Test 01 V2', 'Test 01']
+[auto_updater] Matched PSD/PSB: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_updater] updater stdout: 2026-05-22 22:37:45   [File]         Removed file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_updater] updater stdout: 2026-05-22 22:37:45   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_updater] updater stdout: Updating PSD in place: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_updater] updater stdout: Updating group: CHECK FILTERS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'SATURATION FILTER' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'COLOUR FILTER' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: LIGHTS LVLS + BURN DODGE 2
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Dodge' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Burn' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: VEGETATION FRONT
+[auto_updater] updater stdout: Updating group: PEOPLE
+[auto_updater] updater stdout: Updating group: GLASS REFLECTION
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Overlay' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Screen' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Reflection Normal' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: PEOPLE GLASS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'People Glass Reflection' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: GLASS REFRACTION
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Refraction Screen' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Refraction Normal' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: LIGHTS LVLS + BURN DODGE 1
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Dodge' before moving it into local archive.
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Burn' before moving it into local archive.
+[auto_updater] updater stdout: Updating group: VEGETATION BACK
+[auto_updater] updater stdout: Updating group: BASE RENDER ELEMENTS
+[auto_updater] updater stdout: WARNING: Could not rename archived item 'Fri May 22 2026 22.23.16' before moving it into local archive.
+[auto_updater] updater stdout: 
+[auto_updater] updater stdout: Done.
+[auto_updater] updater stdout: Updated PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_updater] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01 V2
+[auto_updater] Done. All folders processed successfully.

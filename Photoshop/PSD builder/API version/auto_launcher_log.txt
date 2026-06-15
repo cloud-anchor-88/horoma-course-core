@@ -1,0 +1,423 @@
+
+==== 2026-05-22T21:47:06 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 21:47:07   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] builder stdout: 2026-05-22 21:47:07   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:01:15 ====
+[auto_launcher] Setup error: Scene folder does not exist: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+
+==== 2026-05-22T22:01:32 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:01:32   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] builder stdout: 2026-05-22 22:01:33   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test V2
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:02:51 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:02:51   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: 2026-05-22 22:02:52   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:17:07 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:17:08   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: 2026-05-22 22:17:09   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:18:53 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:18:54   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: 2026-05-22 22:18:55   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:20:10 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:20:10   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: 2026-05-22 22:20:11   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-22T22:23:15 ====
+[auto_launcher] Render output input: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02\VRayCam002.jpg
+[auto_launcher] Scene folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Container folder: C:\Users\Horoma\Desktop\PS automation\Automation
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 2 folder(s) to process.
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: 2026-05-22 22:23:16   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 02
+[auto_launcher] Processing: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: 2026-05-22 22:23:17   [File]         Created file C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 8
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01.psd
+[auto_launcher] Finished: C:\Users\Horoma\Desktop\PS automation\Automation\Test 01
+[auto_launcher] Done. All folders processed successfully.
+
+==== 2026-05-23T13:54:17 ====
+[auto_launcher] Render output input: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Moodboard\MOOD.tif
+[auto_launcher] Scene folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Moodboard
+[auto_launcher] Container folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1
+[auto_launcher] PSD builder resolved to: C:\Users\Horoma\Desktop\PS automation\Final Scripts\API version\psd_builder.py
+[auto_launcher] Scanning sibling scene folders modified in the last 24 hours...
+[auto_launcher] Found 13 folder(s) to process.
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Moodboard
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Moodboard
+[auto_launcher] builder stdout: Supported image files found: 20
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Moodboard
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base
+[auto_launcher] builder stdout: 2026-05-23 13:54:20   [File]         Created file A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base.psd
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base
+[auto_launcher] builder stdout: Supported image files found: 6
+[auto_launcher] builder stdout: Detected document bit depth: 16
+[auto_launcher] builder stdout: Writing PSD/PSB...
+[auto_launcher] builder stdout: Output path: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base.psd
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: Done.
+[auto_launcher] builder stdout: PSD/PSB written to: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base.psd
+[auto_launcher] Finished: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\00 - Base
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park event
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park event
+[auto_launcher] builder stdout: Supported image files found: 26
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park event
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park night time version
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park night time version
+[auto_launcher] builder stdout: Supported image files found: 22
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\06 - Dusk park night time version
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden
+[auto_launcher] builder stdout: Supported image files found: 20
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden Extra
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden Extra
+[auto_launcher] builder stdout: Supported image files found: 20
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\05 - Public rooftop garden Extra
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza
+[auto_launcher] builder stdout: Supported image files found: 22
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza Extra
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza Extra
+[auto_launcher] builder stdout: Supported image files found: 23
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\02 - City-side plazza Extra
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway
+[auto_launcher] builder stdout: Supported image files found: 23
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway Extra
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway Extra
+[auto_launcher] builder stdout: Supported image files found: 23
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\01 - Gateway Extra
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\04 - Ring civic room
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\04 - Ring civic room
+[auto_launcher] builder stdout: Supported image files found: 21
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\04 - Ring civic room
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge side plazza
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge side plazza
+[auto_launcher] builder stdout: Supported image files found: 20
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge side plazza
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Processing: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge day
+[auto_launcher] builder stdout: Python executable: C:\Users\Horoma\AppData\Local\Programs\Python\Python310\python.exe
+[auto_launcher] builder stdout: Input folder: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge day
+[auto_launcher] builder stdout: Supported image files found: 23
+[auto_launcher] builder stdout: 
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: ERROR
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: Unexpected error:
+[auto_launcher] builder stdout: ValueError: <COMPRESSION.SGILOG: 34676> not supported
+[auto_launcher] builder stdout: ================================================================================
+[auto_launcher] builder stdout: 
+[auto_launcher] Builder failed for: A:\Horoma Studio Dropbox\Simon Oudiette\HOROMA_GUMROAD\COMPOSITION MASTERCLASS\Podia\V.4 2025\Scenes for each lessons\D9\Projet 432 - Almeida Studios - Twin Park Towers\RENDER BATCHES\V1\03 - Park edge day
+[auto_launcher] Builder exit code: 1
+[auto_launcher] Done with 12 failure(s).
