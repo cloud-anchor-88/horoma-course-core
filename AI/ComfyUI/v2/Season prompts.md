@@ -1,0 +1,20 @@
+# Season prompts
+
+Paste one into the **PROMPT: the season** box of the Seasons workflow.
+
+## Winter
+
+Convert the entire scene to deep midwinter after heavy snowfall. Bury the ground and every other horizontal surface in the frame under thick unbroken snow. Settle heavy snow on the trees and planting: broadleaf trees and shrubs are bare branches carrying snow, conifers keep their dark needles under it. Replace the sky with a flat cold overcast winter sky. Make the daylight weak and low with long soft shadows across the snow, neutral and cool, without turning the facade blue. Apply the change consistently across the whole image, foreground and far background alike, all the way to the horizon. Keep the building itself unchanged: same architecture, same facade materials, same windows, same camera position and framing. Every ground surface keeps its own material and shape: grass stays grass, paving stays paving, a slope stays a slope; the season only covers, wets or recolours it. Recolour and cover what is already there; add no new trees, people or objects.
+
+## Autumn
+
+Convert the entire scene to late autumn. Scatter fallen leaves lightly over the ground: on grass they lie in the grass, on paving they lie on the stones, and every surface stays what it is. Turn the leafy trees and shrubs to muted rust, ochre and yellow, thinning and half bare; conifers stay green. Give the sky soft broken autumn cloud with light haze in the distance. Make the sun soft and low with long gentle shadows and a slightly warmer white balance. Keep the colours natural and muted, not saturated, and no sunset sky. Apply the change consistently across the whole image, foreground and far background alike, all the way to the horizon. Keep the building itself unchanged: same architecture, same facade materials, same windows, same camera position and framing. Every ground surface keeps its own material and shape: grass stays grass, paving stays paving, a slope stays a slope; the season only covers, wets or recolours it. Recolour and cover what is already there; add no new trees, people or objects.
+
+## Fog
+
+Convert the entire scene to a thick foggy morning. Soak and darken the ground and every other horizontal surface. Fade the planting in the distance into the fog until only soft grey silhouettes remain; keep the nearest planting readable. Fill the scene with dense low fog so the background and the neighbouring buildings fade into soft grey, with strong aerial perspective. Remove all hard shadows and light the scene with flat diffuse light, desaturated and cool. Apply the change consistently across the whole image, foreground and far background alike, all the way to the horizon. Keep the building itself unchanged: same architecture, same facade materials, same windows, same camera position and framing. Every ground surface keeps its own material and shape: grass stays grass, paving stays paving, a slope stays a slope; the season only covers, wets or recolours it. Recolour and cover what is already there; add no new trees, people or objects.
+
+## Rain at dusk
+
+Convert the entire scene to heavy rain at early dusk. Wet the ground: hard surfaces turn dark and reflective with shallow puddles, grass stays grass, soaked and darker. Darken and wet the planting, with leaves glossy from the rain. Fill the air with visible streaks of heavy rain, under a deep blue twilight sky that is still clearly lighter than night, light enough to read every material of the building. Light the scene with the cool fading light of early dusk and warm light glowing from the windows, reflected in the wet ground. Apply the change consistently across the whole image, foreground and far background alike, all the way to the horizon. Keep the building itself unchanged: same architecture, same facade materials, same windows, same camera position and framing. Every ground surface keeps its own material and shape: grass stays grass, paving stays paving, a slope stays a slope; the season only covers, wets or recolours it. Recolour and cover what is already there; add no new trees, people or objects.
+

@@ -1,0 +1,40 @@
+# ComfyUI workflows v2, sorted by VRAM
+
+The folders say the **smallest graphics card** each workflow should run on. A card with more VRAM can run everything
+in the smaller folders too, and the 16GB versions simply work at a higher resolution.
+They were tested on a 24 GB card held down to 8, 12 and 16 GB, not on real cards of those sizes, and the smallest
+size ran right at the limit. 12 and 16 GB should work; 8 GB might.
+The older workflows one level up are untouched.
+
+| Folder | Workflow | What it does | Models you need |
+|---|---|---|---|
+| `8GB` | FTGU - Seasons Fast - 8GB | Winter, autumn, fog or rain at dusk in about a minute on a fast card (about 1 megapixel). Good for exploring, but it can shift your framing a little | Seasons Fast pack |
+| `12GB` | FTGU - Seasons Faithful - 12GB | The same seasons, keeping your camera and building where they are. Slower (about 1 megapixel) | Qwen-Image 2.1 pack |
+| `12GB` | FTGU - People - 12GB | Adds a crowd to your render without changing the architecture (about 1 megapixel) | Qwen-Image 2.1 pack |
+| `12GB` | FTGU - Image to 3D - 12GB | One image in, a textured 3D model (GLB with PBR maps) out. A switch picks Pixal3D (default) or TRELLIS.2 | Image to 3D pack |
+| `16GB` | FTGU - Seasons Faithful - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack |
+| `16GB` | FTGU - People - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack |
+| `16GB` | FTGU - People and cutouts - 16GB | The crowd, a transparent cutout and a mask, all at the size of your own render | Qwen-Image 2.1 pack + the Horoma People node |
+
+The model lists and download links are in lesson D0_02, section 7. ComfyUI **0.37.0 or newer** is required.
+
+## Use them
+
+Drag the `.json` file onto the ComfyUI canvas. Change the image in **Load your render**, edit the text in the box titled
+**PROMPT**, press Run. Results land in `ComfyUI\output\FTGU`.
+
+The season prompts (winter, autumn, fog, rain at dusk) are in `Season prompts.md`. Paste the one you want.
+
+## The people cutout node
+
+`People and cutouts` needs one extra node. Clone it into `custom_nodes`, install its requirements, restart ComfyUI:
+
+```
+git clone https://github.com/cloud-anchor-88/ComfyUI-Horoma-People.git
+```
+
+## If it runs out of memory
+
+- Lower **Size (megapixels)** first. 1.0 is safe nearly everywhere.
+- Close the browser tabs, Photoshop and A1111. Anything else on the GPU counts.
+- Not enough system RAM also looks like a crash. The big models stream from RAM, so 32 GB is the practical minimum.
