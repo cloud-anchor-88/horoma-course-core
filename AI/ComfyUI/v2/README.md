@@ -27,10 +27,13 @@ The season prompts (winter, autumn, fog, rain at dusk) are in `Season prompts.md
 
 ## The people cutout node
 
-`People and cutouts` needs one extra node. Clone it into `custom_nodes`, install its requirements, restart ComfyUI:
+`People and cutouts` needs one extra node, which is in this course folder at `AI\ComfyUI\custom_nodes\ComfyUI-Horoma-People`.
+Copy that folder into the `custom_nodes` folder of your ComfyUI package, install its requirements from a command prompt
+at your ComfyUI package folder, then restart ComfyUI:
 
 ```
-git clone https://github.com/cloud-anchor-88/ComfyUI-Horoma-People.git
+venv\Scripts\activate
+pip install -r custom_nodes\ComfyUI-Horoma-People\requirements.txt
 ```
 
 ## If it runs out of memory
