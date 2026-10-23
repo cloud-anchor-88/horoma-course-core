@@ -15,7 +15,7 @@ pip install -r custom_nodes\ComfyUI-Horoma-People\requirements.txt
 
 If a later `git pull` updates this folder, copy it over again.
 
-Restart ComfyUI. The first run downloads the models it needs (about 1.5 GB for `fast`, about 3 GB with `fine`).
+Restart ComfyUI. The first run downloads the models it needs (about 0.6 GB for `fast`, about 1.4 GB with `fine`).
 Needs a ComfyUI recent enough to ship `comfy.bg_removal_model` (the same build the course workflows need).
 
 ## Modes
