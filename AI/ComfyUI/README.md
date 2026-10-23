@@ -1,10 +1,23 @@
-# ComfyUI workflows v2, sorted by VRAM
+# ComfyUI workflows
 
-The folders say the **smallest graphics card** each workflow should run on. A card with more VRAM can run everything
-in the smaller folders too, and the 16GB versions simply work at a higher resolution.
+Everything for ComfyUI in the course is in this folder. ComfyUI **0.37.0 or newer** runs all of it.
+The model lists and download links are in lesson D0_02, section 7.
+
+## The workflows from the lessons
+
+| Workflow | Notes |
+|---|---|
+| FTGU - Character generator | The first time you open it, use Manager > Install Missing Custom Nodes, then restart |
+| FTGU - Reference generator | Same: Install Missing Custom Nodes. In **Load CLIP Vision**, pick CLIP-ViT-H-14 |
+| FTGU - Upscaler | Same: Install Missing Custom Nodes |
+| FTGU - img23D | Legacy. Needs the old Trellis setup from D0_02. Use `12GB\FTGU - Image to 3D - 12GB` instead |
+
+## The newer workflows, sorted by graphics card
+
+The `8GB`, `12GB` and `16GB` folders say the **smallest graphics card** each workflow should run on. A card with more
+VRAM can run everything in the smaller folders too, and the 16GB versions simply work at a higher resolution.
 They were tested on a 24 GB card held down to 8, 12 and 16 GB, not on real cards of those sizes, and the smallest
 size ran right at the limit. 12 and 16 GB should work; 8 GB might.
-The older workflows one level up are untouched.
 
 | Folder | Workflow | What it does | Models you need |
 |---|---|---|---|
@@ -16,8 +29,6 @@ The older workflows one level up are untouched.
 | `16GB` | FTGU - People - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack |
 | `16GB` | FTGU - People and cutouts - 16GB | The crowd, a transparent cutout and a mask, all at the size of your own render | Qwen-Image 2.1 pack + the Horoma People node |
 
-The model lists and download links are in lesson D0_02, section 7. ComfyUI **0.37.0 or newer** is required.
-
 ## Use them
 
 Drag the `.json` file onto the ComfyUI canvas. Change the image in **Load your render**, edit the text in the box titled
@@ -27,7 +38,7 @@ The season prompts (winter, autumn, fog, rain at dusk) are in `Season prompts.md
 
 ## The people cutout node
 
-`People and cutouts` needs one extra node, which is in this course folder at `AI\ComfyUI\custom_nodes\ComfyUI-Horoma-People`.
+`People and cutouts` needs one extra node, which is in this folder at `custom_nodes\ComfyUI-Horoma-People`.
 Copy that folder into the `custom_nodes` folder of your ComfyUI package, install its requirements from a command prompt
 at your ComfyUI package folder, then restart ComfyUI:
 
