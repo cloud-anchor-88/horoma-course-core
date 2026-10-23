@@ -411,14 +411,14 @@
     },
     {
       "id": 12,
-      "type": "VAEDecodeTiled_TiledDiffusion",
+      "type": "VAEDecodeTiled",
       "pos": [
         2225,
         295
       ],
       "size": {
         "0": 315,
-        "1": 102
+        "1": 150
       },
       "flags": {},
       "order": 13,
@@ -447,12 +447,15 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VAEDecodeTiled_TiledDiffusion"
+        "Node name for S&R": "VAEDecodeTiled"
       },
       "widgets_values": [
         1024,
-        true
-      ]
+        64,
+        64,
+        8
+      ],
+      "title": "VAE Decode (Tiled)"
     },
     {
       "id": 16,
