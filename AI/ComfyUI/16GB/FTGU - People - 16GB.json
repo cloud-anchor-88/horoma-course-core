@@ -1,7 +1,7 @@
 {
  "id": "7b306ca6-9945-43e8-9fff-ab089bae2e2d",
  "revision": 0,
- "last_node_id": 11,
+ "last_node_id": 12,
  "last_link_id": 28,
  "nodes": [
   {
@@ -748,6 +748,30 @@
     "megapixels": 2.25,
     "resolution_steps": 32
    }
+  },
+  {
+   "id": 12,
+   "type": "MarkdownNote",
+   "title": "NON-COMMERCIAL: read before using for client work",
+   "pos": [
+    100,
+    -200
+   ],
+   "size": [
+    520,
+    290
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "## Not for client work\n\nThis workflow runs on **Qwen-Image 2.1**, which is released under the **Qwen Research License**: non-commercial use only (learning, research, tests).\n\nDon't use its images in client work, competitions you're paid for, or anything you sell. Commercial use needs a separate licence from the model's maker.\n\nFor client images, open the **(client work)** version of this workflow instead, in the `8GB` or `16GB` folder (or Seasons Fast). They run on Qwen-Image-Edit 2511, which allows commercial use."
+   ],
+   "color": "#322",
+   "bgcolor": "#533"
   }
  ],
  "links": [

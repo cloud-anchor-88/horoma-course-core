@@ -1,7 +1,7 @@
 {
  "id": "21f88375-db47-44cc-87dd-64f406f8b251",
  "revision": 0,
- "last_node_id": 38,
+ "last_node_id": 39,
  "last_link_id": 70,
  "nodes": [
   {
@@ -1545,6 +1545,30 @@
    "widgets_values_named": {
     "filename_prefix": "FTGU/people-mask"
    }
+  },
+  {
+   "id": 39,
+   "type": "MarkdownNote",
+   "title": "NON-COMMERCIAL: read before using for client work",
+   "pos": [
+    100,
+    -200
+   ],
+   "size": [
+    520,
+    290
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "## Not for client work\n\nThis workflow runs on **Qwen-Image 2.1**, which is released under the **Qwen Research License**: non-commercial use only (learning, research, tests).\n\nDon't use its images in client work, competitions you're paid for, or anything you sell. Commercial use needs a separate licence from the model's maker.\n\nFor client images, open the **(client work)** version of this workflow instead, in the `8GB` or `16GB` folder (or Seasons Fast). They run on Qwen-Image-Edit 2511, which allows commercial use."
+   ],
+   "color": "#322",
+   "bgcolor": "#533"
   }
  ],
  "links": [

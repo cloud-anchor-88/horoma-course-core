@@ -19,15 +19,27 @@ VRAM can run everything in the smaller folders too, and the 16GB versions simply
 They were tested on a 24 GB card held down to 8, 12 and 16 GB, not on real cards of those sizes, and the smallest
 size ran right at the limit. 12 and 16 GB should work; 8 GB might.
 
-| Folder | Workflow | What it does | Models you need |
-|---|---|---|---|
-| `8GB` | FTGU - Seasons Fast - 8GB | Winter, autumn, fog or rain at dusk in about a minute on a fast card (about 1 megapixel). Good for exploring, but it can shift your framing a little | Seasons Fast pack |
-| `12GB` | FTGU - Seasons Faithful - 12GB | The same seasons, keeping your camera and building where they are. Slower (about 1 megapixel) | Qwen-Image 2.1 pack |
-| `12GB` | FTGU - People - 12GB | Adds a crowd to your render without changing the architecture (about 1 megapixel) | Qwen-Image 2.1 pack |
-| `12GB` | FTGU - Image to 3D - 12GB | One image in, a textured 3D model (GLB with PBR maps) out. A switch picks Pixal3D (default) or TRELLIS.2 | Image to 3D pack |
-| `16GB` | FTGU - Seasons Faithful - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack |
-| `16GB` | FTGU - People - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack |
-| `16GB` | FTGU - People and cutouts - 16GB | The crowd, a transparent cutout and a mask, all at the size of your own render | Qwen-Image 2.1 pack + the Horoma People node |
+Seasons Faithful, People and People and cutouts each come in **two versions**. The plain one runs on Qwen-Image 2.1,
+whose licence is **non-commercial only**. The **(client work)** one runs on Qwen-Image-Edit 2511, whose Apache 2.0
+licence allows client work. Learn and test with either; deliver client images only from the (client work) versions,
+Seasons Fast and Image to 3D.
+
+| Folder | Workflow | What it does | Models you need | Client work? |
+|---|---|---|---|---|
+| `8GB` | FTGU - Seasons Fast - 8GB | Winter, autumn, fog or rain at dusk in about a minute on a fast card (about 1 megapixel). Good for exploring, but it can shift your framing a little | Seasons Fast pack | Yes |
+| `8GB` | FTGU - Seasons Faithful (client work) - 8GB | The seasons, keeping your camera and building where they are (about 1 megapixel, about 6 minutes on a fast card) | Seasons Fast pack + Client work pack | Yes |
+| `8GB` | FTGU - People (client work) - 8GB | Adds a crowd, or the one person you describe, without changing the architecture (about 1 megapixel) | Seasons Fast pack + Client work pack | Yes |
+| `12GB` | FTGU - Seasons Faithful - 12GB | The seasons, keeping your camera and building where they are. Holds a little more detail than the client work version (about 1 megapixel) | Qwen-Image 2.1 pack | **No**, non-commercial |
+| `12GB` | FTGU - People - 12GB | Adds a crowd to your render without changing the architecture (about 1 megapixel) | Qwen-Image 2.1 pack | **No**, non-commercial |
+| `12GB` | FTGU - Image to 3D - 12GB | One image in, a textured 3D model (GLB with PBR maps) out. A switch picks Pixal3D (default) or TRELLIS.2 | Image to 3D pack | Yes |
+| `16GB` | FTGU - Seasons Faithful (client work) - 16GB | The client work seasons at about 2.25 megapixels | Seasons Fast pack + Client work pack | Yes |
+| `16GB` | FTGU - People (client work) - 16GB | The client work people at about 2.25 megapixels | Seasons Fast pack + Client work pack | Yes |
+| `16GB` | FTGU - People and cutouts (client work) - 16GB | The crowd, a transparent cutout and a mask, all at the size of your own render | Seasons Fast pack + Client work pack + the Horoma People node | Yes |
+| `16GB` | FTGU - Seasons Faithful - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack | **No**, non-commercial |
+| `16GB` | FTGU - People - 16GB | The same at about 2.25 megapixels | Qwen-Image 2.1 pack | **No**, non-commercial |
+| `16GB` | FTGU - People and cutouts - 16GB | The crowd, a transparent cutout and a mask, all at the size of your own render | Qwen-Image 2.1 pack + the Horoma People node | **No**, non-commercial |
+
+The non-commercial workflows open with a red note saying so, the client work ones with a green note.
 
 ## Use them
 
@@ -35,6 +47,15 @@ Drag the `.json` file onto the ComfyUI canvas. Change the image in **Load your r
 **PROMPT**, press Run. Results land in `ComfyUI\output\FTGU`.
 
 The season prompts (winter, autumn, fog, rain at dusk) are in `Season prompts.md`. Paste the one you want.
+The People prompt is yours to rewrite too: describe a crowd, or one specific person ("one woman in a long red coat
+crossing the road").
+
+**Client work versions: the denoise setting.** They work from your render, and the Sampler's **denoise** decides how
+much they may change: 0.92 for seasons (0.95 in the 16GB version), 0.85 for people. Each one opens with a green note
+explaining its settings. If the change is too weak, raise it by 0.02 at a time. If the
+camera or the building moves, lower it. The useful range is narrow: for winter on the test render at 1 megapixel, 0.85
+barely changed anything and 0.95 already moved the camera. At 2.25 megapixels, 0.95 gives frost rather than snow and
+0.96 already moves the camera, so for deep snow use the 8GB version and upscale the result.
 
 ## The people cutout node
 
