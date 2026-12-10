@@ -370,18 +370,23 @@ def _sam_mask(crop_rgb, box):
 
 
 def _vitmatte_alpha(crop_rgb, trimap):
+    """ViTMatte alpha for one crop. Preprocessing is done here by hand (image to [-1, 1], trimap to [0, 1], padded to
+    a multiple of 32) instead of through the transformers image processor, whose behaviour changed between
+    transformers versions and broke this call ("size of tensor a (4) must match b (3)")."""
     import torch
-    proc, model = _vitmatte()
+    _proc, model = _vitmatte()
     h, w = trimap.shape
-    try:
-        inputs = proc(images=Image.fromarray(crop_rgb), trimaps=Image.fromarray(trimap), return_tensors="pt")
-    except ValueError:
-        # A sliver of a crop (a figure a few pixels wide) leaves the processor unable to tell channels
-        # from pixels. Fall back to the hard silhouette for that one person instead of failing the run.
+    if h < 8 or w < 8:
         print(f"[Horoma People] ViTMatte skipped a {w}x{h} crop, using the silhouette")
         return (trimap == 255).astype(np.float32)
+    img = (torch.from_numpy(np.ascontiguousarray(crop_rgb)).permute(2, 0, 1).float() / 255.0 - 0.5) / 0.5
+    tri = torch.from_numpy(np.ascontiguousarray(trimap)).float().unsqueeze(0) / 255.0
+    x = torch.cat([img, tri], 0).unsqueeze(0)
+    ph, pw = (-h) % 32, (-w) % 32
+    if ph or pw:
+        x = torch.nn.functional.pad(x, (0, pw, 0, ph))
     with torch.no_grad():
-        a = model(pixel_values=inputs["pixel_values"].to(_device())).alphas[0, 0]
+        a = model(pixel_values=x.to(_device())).alphas[0, 0]
     return a[:h, :w].float().cpu().numpy()
 
 

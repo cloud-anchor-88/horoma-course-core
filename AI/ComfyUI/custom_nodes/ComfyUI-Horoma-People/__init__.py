@@ -41,7 +41,7 @@ class HoromaPeopleMatte:
         try:
             with torch.inference_mode(False), torch.no_grad():
                 for i in range(image.shape[0]):
-                    rgb = (image[i].cpu().numpy() * 255 + 0.5).clip(0, 255).astype(np.uint8)
+                    rgb = (image[i][..., :3].cpu().numpy() * 255 + 0.5).clip(0, 255).astype(np.uint8)
                     fn = mp.matte_fine if mode == "fine" else mp.matte_fast
                     alpha, _ = fn(rgb, conf)
                     fg = mp.estimate_foreground(rgb, alpha)
