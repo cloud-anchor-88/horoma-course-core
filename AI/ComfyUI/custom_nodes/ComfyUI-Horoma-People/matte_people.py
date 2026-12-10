@@ -149,18 +149,22 @@ def _yolo_pass(rgb, imgsz, conf, offset=(0, 0), full_shape=None):
         return out
     H, W = full_shape or rgb.shape[:2]
     ox, oy = offset
-    for m, b, c, k in zip(res.masks.data.cpu().numpy(), res.boxes.xyxy.cpu().numpy(),
-                          res.boxes.conf.cpu().numpy(), res.boxes.cls.cpu().numpy()):
-        m = m > 0.5
+    for i, (b, c, k) in enumerate(zip(res.boxes.xyxy.cpu().numpy(), res.boxes.conf.cpu().numpy(),
+                                      res.boxes.cls.cpu().numpy())):
+        m = (res.masks.data[i] > 0.5).cpu().numpy()  # one at a time: on an 8K frame they are 33 MB each
         if m.shape != rgb.shape[:2]:
             m = cv2.resize(m.astype(np.uint8), (rgb.shape[1], rgb.shape[0]),
                            interpolation=cv2.INTER_NEAREST) > 0
-        if not m.any():
+        rows, cols = np.flatnonzero(m.any(1)), np.flatnonzero(m.any(0))
+        if not rows.size:
             continue
+        # holes filled inside the mask's own box: over the whole frame this was 65 of 83 s on
+        # an 8K take with 70 detections, for the same result
+        cy0, cy1, cx0, cx1 = rows[0], rows[-1] + 1, cols[0], cols[-1] + 1
         x0, y0, x1, y1 = (int(round(v)) for v in b)
         out.append({"cls": int(k), "conf": float(c),
                     "box": (x0 + ox, y0 + oy, x1 + ox, y1 + oy),
-                    "mask": binary_fill_holes(m), "offset": (ox, oy)})
+                    "mask": binary_fill_holes(m[cy0:cy1, cx0:cx1]), "offset": (ox + int(cx0), oy + int(cy0))})
     return out
 
 
